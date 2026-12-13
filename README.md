@@ -1,28 +1,52 @@
 # Guessing Game
 
-A small programming project built around a number-guessing game.
+A small number-guessing programming project. The goal is to practise the basic building blocks of interactive programming through a simple game loop.
 
-## Project overview
+## Why this project?
 
-The repository contains the implementation of a guessing-game exercise. The exact language, input flow and game rules are defined by the source files in this repository; this README does not assume unverified features.
+A guessing game is a compact way to learn how a program accepts input, compares values, makes decisions and repeats an interaction until a condition is met.
 
-## Repository
+## Core game concept
 
-- **Source code:** https://github.com/Srujan3208/guessing_game
+1. The program chooses or defines a target value.
+2. The player enters a guess.
+3. The program compares the guess with the target.
+4. It provides feedback so the player can adjust the next guess.
+5. The game ends when the correct answer or an exit condition is reached.
 
-## Getting started
+## Concepts demonstrated
 
-1. Clone the repository.
-2. Check the source file extension and any dependency manifest.
-3. Install the required runtime or dependencies, if any.
-4. Run the program using the command appropriate to the language and entry-point file in the repository.
+- Reading and validating user input.
+- Conditional statements and comparisons.
+- Loops and repeated attempts.
+- Random number generation, if enabled by the current implementation.
+- Basic program flow and termination.
 
-## Learning goals
+## Technology
 
-- Practice conditional logic and repetition.
-- Work with user input and validation.
-- Organize a small program into understandable steps.
+The exact language and runtime should be read from the source files in this repository. This README intentionally does not claim a specific language or dependency until the source entry point has been verified.
+
+## Run locally
+
+```bash
+git clone https://github.com/Srujan3208/guessing_game.git
+cd guessing_game
+```
+
+Open the source file in the appropriate language runtime or IDE and run the entry-point file. Check the repository file list for the exact filename and compiler/runtime requirements.
+
+## Possible improvements
+
+- Add difficulty levels and a configurable number range.
+- Display the number of attempts.
+- Add replay and quit options.
+- Handle non-numeric input gracefully.
+- Add unit tests for the comparison and game-state logic.
+
+## Project status
+
+A small learning project. The feature description above explains the game concept; consult the source code for the exact implemented behaviour.
 
 ## Author
 
-[Srujan](https://github.com/Srujan3208)
+**Srujan** · [GitHub](https://github.com/Srujan3208)
